@@ -1,0 +1,38 @@
+# KapiQuietTimer – cicha praca z kapibarą
+
+**Aplikacja: https://app.cappysoft.pl/KapiQuietTimer/**
+
+Minutnik pracy w skupieniu na rzutnik. Dopóki w klasie jest spokojnie, kapibara buduje tamę z patyków. Po około dwóch sekundach hałasu jeden patyk odpływa, a w ciszy wraca. Tama zawsze powstaje do końca, a kapibary wskakują do stawu.
+
+Otwórz `index.html` w przeglądarce. Nie trzeba niczego instalować ani zakładać konta. Aplikacja działa po polsku i po angielsku.
+
+## Co jest w środku
+
+- Czas od 3 do 45 minut i trzy tryby: cicha praca, szeptem w parach, praca w grupach.
+- Niebo zmienia się od poranka do zachodu, więc upływ czasu widać bez czytania zegara.
+- **Prezent na koniec** z listy nagród ustalonej przez nauczyciela.
+- **Staw klasy** – każda tama dokłada jedną z dwunastu rzeczy. Każda klasa ma swój staw, który można zapisać jako obraz.
+- **Dziennik ciszy** – wykres głośności każdej lekcji, podsumowanie tygodnia, minuta, w której najczęściej robi się głośno, i plik CSV.
+- Małe okno na wierzchu innych programów (Chrome i Edge), szum strumienia, który cichnie przy hałasie, ubieranie kapibary.
+- Tryb bez mikrofonu: patyk zabiera nauczyciel przyciskiem albo spacją.
+
+Klawisze: Enter – start, P – przerwa, + – minuta więcej, spacja – zabierz patyk, Esc – wyjście.
+
+## Zasady
+
+Ekran nie pokazuje, kto hałasuje, ani żadnych liczb głośności. Krótkie stuknięcia się nie liczą. Tamy nie da się zniszczyć, a naraz odpływają najwyżej trzy patyki.
+
+## Prywatność
+
+Mikrofon tylko mierzy głośność. Dźwięk nie jest nagrywany ani wysyłany. W przeglądarce zostają ustawienia, nazwy klas i wykresy głośności.
+
+Głośność mierzy moduł [KapiVoiceLab](https://github.com/thecappiestsoft/KapiVoiceLab) (`js/kapivoicelab.js`). Korzysta z profilu sali zapisanego w KapiVoiceLab, jeśli obie aplikacje działają pod tym samym adresem. Progi sprawdzano na sztucznym hałasie, więc w prawdziwej klasie mogą wymagać zmiany czułości.
+
+## Testy
+
+    node tools/test.js
+    node tools/przegladarka.js
+
+Drugi wymaga Chrome. `node tools/ogladanie.js` zapisuje zrzuty ekranów w `tools/out`.
+
+Licencja MIT. © 2026 [CappySoft.pl](https://cappysoft.pl/)
