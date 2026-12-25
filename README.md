@@ -1,6 +1,6 @@
-# KapiQuietTimer – cicha praca z kapibarą
+# CappyQuietTimer – cicha praca z kapibarą
 
-**Aplikacja: https://app.cappysoft.pl/KapiQuietTimer/**
+**Aplikacja: https://app.cappysoft.pl/CappyQuietTimer/**
 
 Minutnik pracy w skupieniu na rzutnik. Dopóki w klasie jest spokojnie, kapibara buduje tamę z patyków. Po około dwóch sekundach hałasu jeden patyk odpływa, a w ciszy wraca. Tama zawsze powstaje do końca, a kapibary wskakują do stawu.
 
@@ -26,7 +26,7 @@ Ekran nie pokazuje, kto hałasuje, ani żadnych liczb głośności. Krótkie stu
 
 Mikrofon tylko mierzy głośność. Dźwięk nie jest nagrywany ani wysyłany. W przeglądarce zostają ustawienia, nazwy klas i wykresy głośności.
 
-Głośność mierzy moduł [KapiVoiceLab](https://github.com/thecappiestsoft/KapiVoiceLab) (`js/kapivoicelab.js`). Korzysta z profilu sali zapisanego w KapiVoiceLab, jeśli obie aplikacje działają pod tym samym adresem. Progi sprawdzano na sztucznym hałasie, więc w prawdziwej klasie mogą wymagać zmiany czułości.
+Głośność mierzy moduł [CappyVoiceLab](https://github.com/thecappiestsoft/CappyVoiceLab) (`js/kapivoicelab.js`). Korzysta z profilu sali zapisanego w CappyVoiceLab, jeśli obie aplikacje działają pod tym samym adresem. Progi sprawdzano na sztucznym hałasie, więc w prawdziwej klasie mogą wymagać zmiany czułości.
 
 ## Testy
 

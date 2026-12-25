@@ -1,4 +1,4 @@
-/* KapiQuietTimer – rysunki: rzeka, rosnąca tama, kapibara budowniczy i staw klasy. */
+/* CappyQuietTimer – rysunki: rzeka, rosnąca tama, kapibara budowniczy i staw klasy. */
 (function (g) {
   const KH = g.KH, S = g.QTS = {}, { ell, p, rr, lin, at, los } = KH.R, { kl, mi, md, ea } = KH.mat, INK = KH.INK, T = Math.PI * 2, H = 900;
   const grad = (c, y0, y1, k) => { const q = c.createLinearGradient(0, y0, 0, y1); k.forEach((v, i) => q.addColorStop(i / (k.length - 1), v)); return q; }, hex = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16)), mk = (a, b, t) => { const x = hex(a), y = hex(b); return `rgb(${x.map((v, i) => Math.round(mi(v, y[i], t))).join()})`; };

@@ -1,4 +1,4 @@
-/* KapiQuietTimer – zasady budowania tamy. Bez ekranu i mikrofonu, więc łatwo je sprawdzić: node tools/test.js
+/* CappyQuietTimer – zasady budowania tamy. Bez ekranu i mikrofonu, więc łatwo je sprawdzić: node tools/test.js
    Czas płynie zawsze. Patyk odpływa dopiero po 2 s hałasu i wraca w ciszy. Tamy nie da się zniszczyć. */
 (function (g) {
   const TR = { cicho: .24, szept: .42, grupy: .68 }, kl = (x, a, b) => Math.min(b, Math.max(a, x));
