@@ -1,5 +1,7 @@
 # CappyQuietTimer – cicha praca z kapibarą
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [CappyQuietTimer na CappySoft.pl](https://cappysoft.pl/2026/12/25/cappyquiettimer/)
+
 **Aplikacja: https://app.cappysoft.pl/CappyQuietTimer/**
 
 Minutnik pracy w skupieniu na rzutnik. Dopóki w klasie jest spokojnie, kapibara buduje tamę z patyków. Po około dwóch sekundach hałasu jeden patyk odpływa, a w ciszy wraca. Tama zawsze powstaje do końca, a kapibary wskakują do stawu.
