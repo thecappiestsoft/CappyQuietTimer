@@ -37,3 +37,6 @@ main:focus { outline: none; } /* fokus programowy po zmianie ekranu */
 @media (max-width: 420px) { header .rzad:has(.logo), header .logo, header .logo span { min-width: 0; } header .logo span { overflow-wrap: anywhere; } header .rzad > button { flex: none; } }
 @media (max-width: 360px) { .trzy-t .kaf { min-width: 0; } .trzy-t .kaf b { overflow-wrap: anywhere; } }
 @media (max-width: 360px) { .czas .rzad:last-child { gap: .3rem; } .czas .rzad:last-child button { min-width: 0; } }
+
+/* Stan mikrofonu na scenie: ikona, nie przycisk */
+.stan-mik { display: grid; place-items: center; min-width: 58px; min-height: 58px; border-radius: 50%; background: rgba(255, 255, 255, .85); color: var(--ink); pointer-events: auto; }

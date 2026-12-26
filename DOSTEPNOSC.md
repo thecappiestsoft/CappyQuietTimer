@@ -17,6 +17,8 @@ Błędy WCAG w axe przed i po poprawkach: 32 → 0. Liczone łącznie na wszystk
 - [x] Skróty P, + i 1–3 można wyłączyć w Ustawieniach (2.1.4)
 - [x] Kontrast tekstu co najmniej 4,5 : 1 (1.4.3)
 - [x] Scena lekcji ma opis: tryb, liczba patyków, pozostałe minuty (1.1.1)
+- [x] Obraz stawu i wykresy głośności mają opis: co jest w stawie, w których minutach było za głośno (1.1.1)
+- [x] Stan mikrofonu na scenie jest ikoną z opisem, a nie przyciskiem (4.1.2)
 - [x] Początek, przerwa, odpływający patyk i koniec ogłaszane; zegar nie jest czytany co sekundę (4.1.3)
 - [x] „Mniej ruchu” w Ustawieniach zatrzymuje także wodę i kapibary w czasie lekcji (2.2.2)
 - [x] Szum strumienia jest domyślnie wyłączony, a „Przerwa” go wycisza (1.4.2)
@@ -26,8 +28,6 @@ Błędy WCAG w axe przed i po poprawkach: 32 → 0. Liczone łącznie na wszystk
 
 ## Do zrobienia
 
-- [ ] Obraz stawu klasy i wykresy głośności nie mają pełnego opisu tekstowego (1.1.1). Tekstem podana jest liczba tam, następna rzecz i spokojne minuty.
-- [ ] Ikona mikrofonu na scenie jest przyciskiem, który nic nie robi (4.1.2). Powinna być zwykłą ikoną z opisem.
 - [ ] Test z NVDA i test ręczny klawiaturą.
 
 ## Znane ograniczenia
